@@ -1,0 +1,11 @@
+{
+  "name": "readme-writer-marketplace",
+  "description": "Skills 和命令集合，用于给 GitHub 项目写出像高 stars 项目那样的 README",
+  "plugins": [
+    {
+      "name": "readme-writer",
+      "source": "./plugins/readme-writer",
+      "version": "0.1.0"
+    }
+  ]
+}

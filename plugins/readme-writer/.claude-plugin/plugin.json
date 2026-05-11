@@ -1,0 +1,8 @@
+{
+  "name": "readme-writer",
+  "version": "0.1.0",
+  "description": "Skills 和命令：把项目 README 写成像 GitHub 高 stars 项目那样的高大上风格（中英双语 + 徽章 + 架构图 + 折叠 FAQ）",
+  "author": {
+    "name": "dyt27666-oss"
+  }
+}
