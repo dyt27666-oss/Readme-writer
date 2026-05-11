@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>✨ readme-writer</h1>
+<h1>✨ Readme-writer</h1>
 
 <p><strong>给 Claude Code 加一个"高 stars 项目风格" README 生成技能</strong></p>
 
